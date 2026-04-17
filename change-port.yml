@@ -1,0 +1,21 @@
+- name: Change NGINX Port
+  hosts: web
+  become: yes
+
+  tasks:
+    - name: Change IPv4 port
+      replace:
+        path: /etc/nginx/sites-available/default
+        regexp: 'listen 80;'
+        replace: 'listen 8080;'
+
+    - name: Change IPv6 port
+      replace:
+        path: /etc/nginx/sites-available/default
+        regexp: 'listen \[::\]:80;'
+        replace: 'listen [::]:8080;'
+
+    - name: Restart nginx
+      service:
+        name: nginx
+        state: restarted

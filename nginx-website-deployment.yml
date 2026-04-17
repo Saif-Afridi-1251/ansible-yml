@@ -1,0 +1,17 @@
+- name: Installing nginx and deploying website
+  hosts: web
+  become: yes
+  tasks:
+    - name: installing Nginx
+      apt:
+        name: nginx
+        state: latest
+    - name: Satrt Nginx
+      service:
+        name: nginx
+        state: started
+        enabled: yes
+    - name: Deploying Static Web-page
+      copy:
+        src: index.html
+        dest: /var/www/html

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My DevOps Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background: #0f172a;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li {
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(to right, #0ea5e9, #6366f1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            flex-direction: column;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            background: white;
+            color: #0ea5e9;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Main Layout */
+        .container {
+            display: flex;
+            padding: 40px;
+            gap: 20px;
+        }
+
+        /* Content Section */
+        .content {
+            flex: 3;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Aside */
+        .aside {
+            flex: 1;
+            background: #1e293b;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .aside h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Features Section */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+            background: white;
+        }
+
+        .feature-box {
+            width: 30%;
+            text-align: center;
+        }
+
+        .feature-box h3 {
+            margin-bottom: 10px;
+            color: #0ea5e9;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>DevOps Site OF SAIF AFRIDI</h2>
+        <ul>
+            <li>Home</li>
+            <li>Features</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Deploy with Ansible 🚀</h1>
+        <p>Automate your infrastructure like a Pro</p>
+        <button>Get Started</button>
+	<h1>Task Done </h1>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Content -->
+        <div class="content">
+            <div class="card">
+                <h2>About This Project</h2>
+                <p>This website is deployed using Ansible on AWS EC2 and served via NGINX.</p>
+            </div>
+
+            <div class="card">
+                <h2>Technologies Used</h2>
+                <p>Ansible, AWS EC2, Linux, NGINX, SSH Automation</p>
+            </div>
+        </div>
+
+        <!-- Aside -->
+        <div class="aside">
+            <h3>Quick Info</h3>
+            <p>✔ Multi-server deployment</p>
+            <p>✔ Automated setup</p>
+            <p>✔ Real DevOps workflow</p>
+        </div>
+
+    </div>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature-box">
+            <h3>⚡ Fast</h3>
+            <p>Lightning fast deployment using automation</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🔐 Secure</h3>
+            <p>SSH-based secure communication</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>☁️ Scalable</h3>
+            <p>Easily scale across multiple EC2 instances</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DevOps Project | Built with ❤️ using Ansible BY SAIF AFRIDI</p>
+    </footer>
+
+</body>
+</html>

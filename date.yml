@@ -1,0 +1,9 @@
+- name: Show date on all servers
+  hosts: web
+
+  tasks:
+    - name: Show date
+      command: date
+
+    - name: Show date again
+      command: date
